@@ -1,5 +1,5 @@
 // Auto-generated version file for module: module_ds3231
-// Generated: 2026-11-19 14:37
+// Generated: 2026-12-31 00:32
 // Environment: esp32-rgb
 
 #ifndef MODULE_DS3231_VERSION_H
@@ -10,10 +10,10 @@
 // ============================================================
 
 // Числовая версия (для сравнений)
-#define MODULE_DS3231_VERSION 9
+#define MODULE_DS3231_VERSION 1
 
 // Строковая версия
-#define MODULE_DS3231_VERSION_STR "9"
+#define MODULE_DS3231_VERSION_STR "1"
 
 // Хэш последнего обработанного коммита кода (без учёта *_version.h)
 #define MODULE_DS3231_COMMIT_HASH "11323d5bc84a9e486affd0f35542bfdfa02f8801"
@@ -39,7 +39,7 @@
 // ИНФОРМАЦИЯ О ГЕНЕРАЦИИ
 // ============================================================
 
-#define MODULE_DS3231_GENERATED_TIME "2026-11-19 14:37"
-#define MODULE_DS3231_GENERATED_TIMESTAMP "20261119_143735"
+#define MODULE_DS3231_GENERATED_TIME "2026-12-31 00:32"
+#define MODULE_DS3231_GENERATED_TIMESTAMP "20261231_003227"
 
 #endif // MODULE_DS3231_VERSION_H
